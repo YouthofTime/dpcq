@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RealmData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/realm_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+realm_id = "dou_zhi_qi"
+display_name = "斗之气·九段"
+bonus_max_health = 20.0
+bonus_max_daoqi = 20.0
+move_speed_multiplier = 1.0

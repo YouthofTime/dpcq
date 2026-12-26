@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "black_iron_short_sword"
+display_name = "玄铁短剑"
+light_attack_damage = 24.0
+light_attack_posture_damage = 32.0
+light_attack_windup = 0.06
+light_attack_active_time = 0.08
+light_attack_recovery = 0.14

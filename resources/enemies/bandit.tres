@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+enemy_id = "outer_disciple_bandit"
+display_name = "外门流寇"
+max_health = 120.0
+max_posture = 90.0
+posture_regen_per_second = 15.0
+posture_regen_delay_after_hit = 1.5
+move_speed = 52.0
+attack_range = 26.0
+attack_damage = 14.0
+posture_damage = 24.0
+attack_windup = 0.35
+attack_active_time = 0.08
+attack_cooldown = 1.0
+stagger_duration = 2.4
+daoqi_gain_on_hit = 8.0
+execution_reward_daoqi = 36.0
+execution_burst_duration = 5.0
+execution_burst_multiplier = 1.5
